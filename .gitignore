@@ -1,0 +1,15 @@
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+*.pyc
+backend/modelos/
+*.onnx
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Arquivos temporários e do sistema
+.DS_Store
+Thumbs.db
+.env

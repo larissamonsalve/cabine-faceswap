@@ -1,0 +1,22 @@
+{
+  "name": "CulturaSwap — Festival de Parintins",
+  "short_name": "CulturaSwap",
+  "description": "Aplicação inteligente de transformação visual com detecção facial e FaceSwap inspirada no Festival de Parintins.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
