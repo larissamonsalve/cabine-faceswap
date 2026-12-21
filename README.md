@@ -44,19 +44,19 @@ O **CulturaSwap** é uma cabine fotográfica digital em modo escuro que permite:
 * **Abordagem sem LLM em tempo real:** toda a inferência do *runtime* é orientada a visão computacional e geometria facial, evitando latência e complexidade de modelos de linguagem para uma tarefa puramente visual.
 * **Preparação para PWA e testes em rede local:** suporte a instalação via *manifest* e *Service Worker*, além de resolução dinâmica do *host* da API para testes em *smartphones* na mesma rede Wi-Fi.
 
-## 3. Demonstração da Interface (Screenshots)
+## 3. Demonstração da Interface
 
 Abaixo estão os registros visuais do funcionamento da aplicação em seus principais estados de uso:
 
-### Tela Inicial — Tema Geral (Câmara Escura)
+### Tela Inicial — Tema Geral
 *Visão padrão da cabine ao abrir a aplicação, exibindo o visor óptico à esquerda e o inventário completo com os 12 itens folclóricos à direita em tons neutros de câmara analógica.*
 
 ![Tela Inicial - Tema Geral](docs/screenshots/tela-inicial-geral.png)
 
 ### Filtro Dinâmico — Tema Boi Caprichoso
-*Adaptação automática da paleta de cores, luzes de camarim, bordas e botões para o vermelho encarnado quando o usuário filtra as indumentárias do Boi Garantido.*
+*Adaptação automática da paleta de cores, luzes de camarim, bordas e botões para o vermelho encarnado quando o usuário filtra as indumentárias do Boi Caprichoso.*
 
-![Interface no Tema Garantido](docs/screenshots/tema-caprichoso.png)
+![Interface no Tema Caprichoso](docs/screenshots/tema-caprichoso.png)
 
 ## 4. Arquitetura e Integração
 
